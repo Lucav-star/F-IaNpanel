@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 28" width="640" height="28" preserveAspectRatio="none" role="img" aria-label="Batik Tumpal Divider">
+  <title>Batik Tumpal &amp; Kawung Divider</title>
+  <rect x="0" y="0" width="640" height="28" fill="#F7F1E1"/>
+  <line x1="0" y1="3" x2="640" y2="3" stroke="#1C1917" stroke-width="2.5"/>
+  <line x1="0" y1="25" x2="640" y2="25" stroke="#1C1917" stroke-width="2.5"/>
+  <!-- Repeated Tumpal triangles -->
+  <g stroke="#1C1917" stroke-width="1.5" stroke-linejoin="round">
+    <polygon points="0,25 16,5 32,25" fill="#6B4226"/>
+    <polygon points="32,25 48,5 64,25" fill="#E2AE22"/>
+    <polygon points="64,25 80,5 96,25" fill="#B4532A"/>
+    <polygon points="96,25 112,5 128,25" fill="#2D6A4F"/>
+    <polygon points="128,25 144,5 160,25" fill="#6B4226"/>
+    <polygon points="160,25 176,5 192,25" fill="#E2AE22"/>
+    <polygon points="192,25 208,5 224,25" fill="#B4532A"/>
+    <polygon points="224,25 240,5 256,25" fill="#2D6A4F"/>
+    <polygon points="256,25 272,5 288,25" fill="#6B4226"/>
+    <polygon points="288,25 304,5 320,25" fill="#E2AE22"/>
+    <polygon points="320,25 336,5 352,25" fill="#B4532A"/>
+    <polygon points="352,25 368,5 384,25" fill="#2D6A4F"/>
+    <polygon points="384,25 400,5 416,25" fill="#6B4226"/>
+    <polygon points="416,25 432,5 448,25" fill="#E2AE22"/>
+    <polygon points="448,25 464,5 480,25" fill="#B4532A"/>
+    <polygon points="480,25 496,5 512,25" fill="#2D6A4F"/>
+    <polygon points="512,25 528,5 544,25" fill="#6B4226"/>
+    <polygon points="544,25 560,5 576,25" fill="#E2AE22"/>
+    <polygon points="576,25 592,5 608,25" fill="#B4532A"/>
+    <polygon points="608,25 624,5 640,25" fill="#2D6A4F"/>
+  </g>
+</svg>
