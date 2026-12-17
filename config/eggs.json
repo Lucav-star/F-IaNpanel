@@ -1,0 +1,176 @@
+[
+  {
+    "id": "nodejs-22",
+    "name": "Node.js 22 LTS",
+    "aksara": "ꦤꦺꦴꦢ꧀ ꧒꧒",
+    "runtime": "nodejs",
+    "version": "22",
+    "versionLabel": "22.x LTS (Jod)",
+    "binaryCandidates": ["node", "node22"],
+    "supportedTypes": ["telegram_bot", "api_service"],
+    "defaultInstallCommand": "npm install --no-audit --no-fund",
+    "presets": {
+      "telegram_bot": {
+        "label": "Telegram Bot (Telegraf / grammy / node-telegram-bot-api)",
+        "startCommand": "node index.js",
+        "entryFile": "index.js"
+      },
+      "express": {
+        "label": "Express.js REST API",
+        "startCommand": "node server.js",
+        "entryFile": "server.js"
+      },
+      "fastify": {
+        "label": "Fastify REST API",
+        "startCommand": "node server.js",
+        "entryFile": "server.js"
+      }
+    },
+    "recommendedEnv": ["BOT_TOKEN", "NODE_ENV", "PORT"]
+  },
+  {
+    "id": "nodejs-20",
+    "name": "Node.js 20 LTS",
+    "aksara": "ꦤꦺꦴꦢ꧀ ꧒꧐",
+    "runtime": "nodejs",
+    "version": "20",
+    "versionLabel": "20.x LTS (Iron)",
+    "binaryCandidates": ["node", "node20"],
+    "supportedTypes": ["telegram_bot", "api_service"],
+    "defaultInstallCommand": "npm install --no-audit --no-fund",
+    "presets": {
+      "telegram_bot": {
+        "label": "Telegram Bot (Telegraf / Baileys / grammy)",
+        "startCommand": "node index.js",
+        "entryFile": "index.js"
+      },
+      "express": {
+        "label": "Express.js REST API",
+        "startCommand": "node server.js",
+        "entryFile": "server.js"
+      },
+      "fastify": {
+        "label": "Fastify REST API",
+        "startCommand": "node server.js",
+        "entryFile": "server.js"
+      }
+    },
+    "recommendedEnv": ["BOT_TOKEN", "NODE_ENV", "PORT"]
+  },
+  {
+    "id": "nodejs-18",
+    "name": "Node.js 18 LTS",
+    "aksara": "ꦤꦺꦴꦢ꧀ ꧑꧘",
+    "runtime": "nodejs",
+    "version": "18",
+    "versionLabel": "18.x LTS (Hydrogen)",
+    "binaryCandidates": ["node", "node18"],
+    "supportedTypes": ["telegram_bot", "api_service"],
+    "defaultInstallCommand": "npm install --no-audit --no-fund",
+    "presets": {
+      "telegram_bot": {
+        "label": "Telegram Bot (Legacy Node 18 compatible)",
+        "startCommand": "node index.js",
+        "entryFile": "index.js"
+      },
+      "express": {
+        "label": "Express.js REST API",
+        "startCommand": "node server.js",
+        "entryFile": "server.js"
+      },
+      "fastify": {
+        "label": "Fastify REST API",
+        "startCommand": "node server.js",
+        "entryFile": "server.js"
+      }
+    },
+    "recommendedEnv": ["BOT_TOKEN", "NODE_ENV", "PORT"]
+  },
+  {
+    "id": "python-3.12",
+    "name": "Python 3.12",
+    "aksara": "ꦥꦪ꧀ꦠꦺꦴꦤ꧀ ꧓.꧑꧒",
+    "runtime": "python",
+    "version": "3.12",
+    "versionLabel": "3.12.x (Ubuntu 24.04 Default)",
+    "binaryCandidates": ["python3.12", "python3", "python"],
+    "supportedTypes": ["telegram_bot", "api_service"],
+    "defaultInstallCommand": "pip3 install --break-system-packages -r requirements.txt",
+    "presets": {
+      "telegram_bot": {
+        "label": "Telegram Bot (python-telegram-bot / aiogram / Pyrogram)",
+        "startCommand": "python3 bot.py",
+        "entryFile": "bot.py"
+      },
+      "fastapi": {
+        "label": "FastAPI (Uvicorn)",
+        "startCommand": "uvicorn app:app --host 0.0.0.0 --port 3100",
+        "entryFile": "app.py"
+      },
+      "flask": {
+        "label": "Flask REST API",
+        "startCommand": "python3 app.py",
+        "entryFile": "app.py"
+      }
+    },
+    "recommendedEnv": ["BOT_TOKEN", "PYTHONUNBUFFERED", "PORT"]
+  },
+  {
+    "id": "python-3.11",
+    "name": "Python 3.11",
+    "aksara": "ꦥꦪ꧀ꦠꦺꦴꦤ꧀ ꧓.꧑꧑",
+    "runtime": "python",
+    "version": "3.11",
+    "versionLabel": "3.11.x (Stable)",
+    "binaryCandidates": ["python3.11", "python3", "python"],
+    "supportedTypes": ["telegram_bot", "api_service"],
+    "defaultInstallCommand": "pip3 install --break-system-packages -r requirements.txt",
+    "presets": {
+      "telegram_bot": {
+        "label": "Telegram Bot (aiogram / Telethon / Pyrogram)",
+        "startCommand": "python3 bot.py",
+        "entryFile": "bot.py"
+      },
+      "fastapi": {
+        "label": "FastAPI (Uvicorn)",
+        "startCommand": "uvicorn app:app --host 0.0.0.0 --port 3100",
+        "entryFile": "app.py"
+      },
+      "flask": {
+        "label": "Flask REST API",
+        "startCommand": "python3 app.py",
+        "entryFile": "app.py"
+      }
+    },
+    "recommendedEnv": ["BOT_TOKEN", "PYTHONUNBUFFERED", "PORT"]
+  },
+  {
+    "id": "python-3.10",
+    "name": "Python 3.10",
+    "aksara": "ꦥꦪ꧀ꦠꦺꦴꦤ꧀ ꧓.꧑꧐",
+    "runtime": "python",
+    "version": "3.10",
+    "versionLabel": "3.10.x (Legacy Compatible)",
+    "binaryCandidates": ["python3.10", "python3", "python"],
+    "supportedTypes": ["telegram_bot", "api_service"],
+    "defaultInstallCommand": "pip3 install --break-system-packages -r requirements.txt",
+    "presets": {
+      "telegram_bot": {
+        "label": "Telegram Bot (Legacy Python 3.10)",
+        "startCommand": "python3 bot.py",
+        "entryFile": "bot.py"
+      },
+      "fastapi": {
+        "label": "FastAPI (Uvicorn)",
+        "startCommand": "uvicorn app:app --host 0.0.0.0 --port 3100",
+        "entryFile": "app.py"
+      },
+      "flask": {
+        "label": "Flask REST API",
+        "startCommand": "python3 app.py",
+        "entryFile": "app.py"
+      }
+    },
+    "recommendedEnv": ["BOT_TOKEN", "PYTHONUNBUFFERED", "PORT"]
+  }
+]
