@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 220" width="180" height="220" role="img" aria-label="Gunungan Wayang Jawa F-IaNpanel">
+  <title>Gunungan Wayang Jawa — F-IaNpanel</title>
+  <!-- Hard Neo-Brutalist Offset Shadow -->
+  <path d="M95 14 C122 58 158 98 164 148 C166 168 152 184 134 190 L56 190 C38 184 24 168 26 148 C32 98 68 58 95 14 Z" fill="#1C1917"/>
+  <!-- Outer Cream Body -->
+  <path d="M90 10 C117 54 153 94 159 144 C161 164 147 180 129 186 L51 186 C33 180 19 164 21 144 C27 94 63 54 90 10 Z" fill="#FFFDF7" stroke="#1C1917" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Inner Sogan Frame -->
+  <path d="M90 28 C111 64 141 99 146 140 C147 154 137 166 123 171 L57 171 C43 166 33 154 34 140 C39 99 69 64 90 28 Z" fill="#E2AE22" stroke="#1C1917" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Symmetrical Gunungan Tree / Kalpataru Motifs -->
+  <line x1="90" y1="42" x2="90" y2="165" stroke="#1C1917" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M90 68 C74 68 64 78 58 92 C70 90 80 86 90 78 Z" fill="#6B4226" stroke="#1C1917" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M90 68 C106 68 116 78 122 92 C110 90 100 86 90 78 Z" fill="#6B4226" stroke="#1C1917" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M90 98 C68 98 52 110 46 128 C64 124 78 118 90 108 Z" fill="#B4532A" stroke="#1C1917" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M90 98 C112 98 128 110 134 128 C116 124 102 118 90 108 Z" fill="#B4532A" stroke="#1C1917" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Pendopo Gate at Center Base -->
+  <polygon points="90,124 114,142 66,142" fill="#2D6A4F" stroke="#1C1917" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="74" y="142" width="32" height="29" fill="#FFFDF7" stroke="#1C1917" stroke-width="2.5"/>
+  <rect x="84" y="150" width="12" height="21" fill="#1C1917"/>
+  <!-- Crown Diamond -->
+  <polygon points="90,4 97,14 90,24 83,14" fill="#B4532A" stroke="#1C1917" stroke-width="2.5"/>
+  <!-- Kawung Accent Dots -->
+  <circle cx="90" cy="54" r="4" fill="#FFFDF7" stroke="#1C1917" stroke-width="2"/>
+  <circle cx="58" cy="150" r="3.5" fill="#FFFDF7" stroke="#1C1917" stroke-width="2"/>
+  <circle cx="122" cy="150" r="3.5" fill="#FFFDF7" stroke="#1C1917" stroke-width="2"/>
+  <!-- Base Pedestal Banner with Aksara Jawa -->
+  <rect x="34" y="186" width="112" height="26" rx="4" fill="#6B4226" stroke="#1C1917" stroke-width="3"/>
+  <text x="90" y="204" text-anchor="middle" fill="#F7F1E1" font-family="Noto Sans Javanese, serif" font-size="13" font-weight="700">ꦥꦤꦼꦭ꧀ ꦗꦮ</text>
+</svg>
