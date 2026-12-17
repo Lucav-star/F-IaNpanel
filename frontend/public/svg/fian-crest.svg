@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="F-IaNpanel Crest Jawa">
+  <title>F-IaNpanel Javanese Crest</title>
+  <!-- Offset hard shadow -->
+  <rect x="8" y="8" width="52" height="52" rx="10" fill="#1C1917"/>
+  <!-- Main Kunyit tile -->
+  <rect x="4" y="4" width="52" height="52" rx="10" fill="#E2AE22" stroke="#1C1917" stroke-width="3"/>
+  <!-- Inner Pendopo Diamond -->
+  <polygon points="30,10 50,30 30,50 10,30" fill="#FFFDF7" stroke="#1C1917" stroke-width="2.5"/>
+  <!-- Four Kawung Petals -->
+  <circle cx="30" cy="18" r="2.2" fill="#B4532A"/>
+  <circle cx="30" cy="42" r="2.2" fill="#B4532A"/>
+  <circle cx="18" cy="30" r="2.2" fill="#6B4226"/>
+  <circle cx="42" cy="30" r="2.2" fill="#6B4226"/>
+  <!-- Aksara Jawa Pa -->
+  <text x="30" y="36" text-anchor="middle" fill="#1C1917" font-family="Noto Sans Javanese, serif" font-size="18" font-weight="700">ꦥ</text>
+</svg>
