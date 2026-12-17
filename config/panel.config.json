@@ -1,0 +1,36 @@
+{
+  "appName": "F-IaNpanel",
+  "version": "1.0.0",
+  "theme": {
+    "default": "jawa-neobrutalism-cream",
+    "background": "#F7F1E1",
+    "surface": "#FFFDF7",
+    "ink": "#1C1917",
+    "sogan": "#6B4226",
+    "kunyit": "#D4A017",
+    "bata": "#B4532A",
+    "pandan": "#2D6A4F"
+  },
+  "runtimes": {
+    "nodejs": {
+      "enabled": true,
+      "binary": "node",
+      "packageManager": "npm",
+      "defaultBotStart": "node index.js",
+      "defaultApiStart": "node server.js"
+    },
+    "python": {
+      "enabled": true,
+      "binary": "python3",
+      "packageManager": "pip3",
+      "defaultBotStart": "python3 bot.py",
+      "defaultApiStart": "python3 app.py"
+    }
+  },
+  "limits": {
+    "maxUploadSizeMb": 50,
+    "maxLogLinesPerProcess": 1000,
+    "maxBackoffMs": 30000,
+    "healthCheckIntervalMs": 30000
+  }
+}
